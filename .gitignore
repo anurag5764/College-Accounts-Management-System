@@ -1,0 +1,18 @@
+# Ignore Java files
+*.java
+
+# Ignore compiled files
+*.class
+*.o
+*.exe
+*.out
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
